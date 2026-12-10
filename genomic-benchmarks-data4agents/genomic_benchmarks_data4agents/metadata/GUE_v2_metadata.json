@@ -1382,7 +1382,7 @@
                 "test"
             ],
             "scoring_metric": "Average precision score",
-            "core_set": false
+            "core_set": true
         },
         {
             "dataset_name": "transcription_factor_prediction_mouse_3",
@@ -1578,7 +1578,7 @@
                 "test"
             ],
             "scoring_metric": "Average precision score",
-            "core_set": true
+            "core_set": false
         },
         {
             "dataset_name": "epigenetic_marks_prediction_H3",

@@ -66,7 +66,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sugimoto/mrl-sugimoto_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sugimoto/mrl-sugimoto_train.csv.gz",
                     "sha256": "376f8fe1fd26fa8e89920863e65cfb4dfa508fe53e5bf13a38c6c8bc29c5bafb"
                 },
                 "val": {
@@ -102,7 +102,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sugimoto/mrl-sugimoto_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sugimoto/mrl-sugimoto_val.csv.gz",
                     "sha256": "9d28c92ef894ee1a9c200065a0033c2d563814d2352b60d8846a262bc98000be"
                 },
                 "test": {
@@ -138,7 +138,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sugimoto/mrl-sugimoto_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sugimoto/mrl-sugimoto_test.csv.gz",
                     "sha256": "4f2f99db2bfb023ee78be3211be10da224ff40c242c550b983411d214efd5db3"
                 }
             },
@@ -206,7 +206,7 @@
                         "splice",
                         "target_mrl_mcherry"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-mcherry/mrl-sample-mcherry_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-mcherry/mrl-sample-mcherry_train.csv.gz",
                     "sha256": "1517fa074e8fae469aceb05230b2edfe7ed19da95455ce094b3e08bd04e11189"
                 },
                 "val": {
@@ -240,7 +240,7 @@
                         "splice",
                         "target_mrl_mcherry"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-mcherry/mrl-sample-mcherry_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-mcherry/mrl-sample-mcherry_val.csv.gz",
                     "sha256": "ff44bef213d4d436d657010718a2e9781a4c141337d8c1155340542060cd245b"
                 },
                 "test": {
@@ -274,7 +274,7 @@
                         "splice",
                         "target_mrl_mcherry"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-mcherry/mrl-sample-mcherry_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-mcherry/mrl-sample-mcherry_test.csv.gz",
                     "sha256": "de083c864dd988128e734a65e382008cf38e175b47752ac5785d186e19450de9"
                 }
             },
@@ -342,7 +342,7 @@
                         "splice",
                         "target_mrl_designed"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-designed/mrl-sample-designed_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-designed/mrl-sample-designed_train.csv.gz",
                     "sha256": "385560e9898cdede0970d0263079397a850ae6ad5d058f4468f37e12f81c19fe"
                 },
                 "val": {
@@ -376,7 +376,7 @@
                         "splice",
                         "target_mrl_designed"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-designed/mrl-sample-designed_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-designed/mrl-sample-designed_val.csv.gz",
                     "sha256": "f73c35ecb5a2f257decc757d95e89d83404560a4966d6b9bdae71ad79a993d24"
                 },
                 "test": {
@@ -410,7 +410,7 @@
                         "splice",
                         "target_mrl_designed"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-designed/mrl-sample-designed_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-designed/mrl-sample-designed_test.csv.gz",
                     "sha256": "86fdadfcbe507b41be76f822472cc1c87235a7710f827a9a066eb53a4fce5d65"
                 }
             },
@@ -478,7 +478,7 @@
                         "splice",
                         "target_mrl_varying_length"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-varying/mrl-sample-varying_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-varying/mrl-sample-varying_train.csv.gz",
                     "sha256": "cb1893ab8da117ccd70af21f9ff4efae7e74413b518694b5b9510981f6b1f7cb"
                 },
                 "val": {
@@ -512,7 +512,7 @@
                         "splice",
                         "target_mrl_varying_length"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-varying/mrl-sample-varying_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-varying/mrl-sample-varying_val.csv.gz",
                     "sha256": "f9dc2df83d09ab9b047c3c2312aba01aebb6b3a839a0bb77e9e66236ce368baf"
                 },
                 "test": {
@@ -546,7 +546,7 @@
                         "splice",
                         "target_mrl_varying_length"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-varying/mrl-sample-varying_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-varying/mrl-sample-varying_test.csv.gz",
                     "sha256": "886c2504415214a4a877af6475f0a57d1f55de12cd9f2e0d12ee6879e38ee9b6"
                 }
             },
@@ -617,7 +617,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/translation-efficiency-human/translation-efficiency-human_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/translation-efficiency-human/translation-efficiency-human_train.csv.gz",
                     "sha256": "2bb9b510737678a43a6db225bc0f54cfc96cabf61f68da4aadb0d8b51ad5b8b4"
                 },
                 "val": {
@@ -654,7 +654,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/translation-efficiency-human/translation-efficiency-human_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/translation-efficiency-human/translation-efficiency-human_val.csv.gz",
                     "sha256": "86056da588388e9f8c97fd3f8f5e91af414180ce712f124245408c973cf4683f"
                 },
                 "test": {
@@ -691,7 +691,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/translation-efficiency-human/translation-efficiency-human_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/translation-efficiency-human/translation-efficiency-human_test.csv.gz",
                     "sha256": "27759f0a7512a809915204725c1859812f73c99003670fae9bf75ec10d4bee6e"
                 }
             },
@@ -702,7 +702,7 @@
                 "test"
             ],
             "scoring_metric": "Spearman correlation",
-            "core_set": true
+            "core_set": false
         },
         {
             "dataset_name": "translation-efficiency-mouse",
@@ -731,9 +731,9 @@
                 "train": {
                     "seq_length": {
                         "sequence": {
-                            "min": 311,
+                            "min": 371,
                             "max": 12252,
-                            "median": 3085
+                            "median": 3164
                         }
                     },
                     "seq_alphabet": {
@@ -745,9 +745,9 @@
                         ]
                     },
                     "labels": {
-                        "min": -2.0212738513946533,
+                        "min": -1.991850733757019,
                         "max": 3.156687021255493,
-                        "median": 0.34909623861312866
+                        "median": 0.354541152715683
                     },
                     "dataset_size": 7597,
                     "class_ratio": null,
@@ -762,15 +762,15 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/translation-efficiency-mouse/translation-efficiency-mouse_train.csv.gz",
-                    "sha256": "d38b47783e9bf33339da23b7316074bbd0150c8df3d4ddebe1644e8ef6b2b9ba"
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/translation-efficiency-mouse/translation-efficiency-mouse_train.csv.gz",
+                    "sha256": "7b63df600d23f43a5a5978cc744173067c8062a564c743b56fb527b8b5419200"
                 },
                 "val": {
                     "seq_length": {
                         "sequence": {
-                            "min": 383,
-                            "max": 11971,
-                            "median": 3186
+                            "min": 393,
+                            "max": 11876,
+                            "median": 3004
                         }
                     },
                     "seq_alphabet": {
@@ -782,9 +782,9 @@
                         ]
                     },
                     "labels": {
-                        "min": -1.77683687210083,
-                        "max": 2.8156139850616455,
-                        "median": 0.33834949135780334
+                        "min": -2.0212738513946533,
+                        "max": 2.279662609100342,
+                        "median": 0.3363427668809891
                     },
                     "dataset_size": 1628,
                     "class_ratio": null,
@@ -799,15 +799,15 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/translation-efficiency-mouse/translation-efficiency-mouse_val.csv.gz",
-                    "sha256": "fb3708897c9dec388073fc6898dd4934112d5f48c30ceb83971e6b8b4d4eb0e4"
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/translation-efficiency-mouse/translation-efficiency-mouse_val.csv.gz",
+                    "sha256": "71ce9e4c3cce56396db73d5e505af0cbb86541eacf135621ffc0b7443cc47765"
                 },
                 "test": {
                     "seq_length": {
                         "sequence": {
-                            "min": 394,
-                            "max": 11876,
-                            "median": 3122
+                            "min": 311,
+                            "max": 11971,
+                            "median": 2978
                         }
                     },
                     "seq_alphabet": {
@@ -819,9 +819,9 @@
                         ]
                     },
                     "labels": {
-                        "min": -1.7521103620529175,
-                        "max": 2.279662609100342,
-                        "median": 0.33101238310337067
+                        "min": -1.6491328477859497,
+                        "max": 2.0992963314056396,
+                        "median": 0.2935805767774582
                     },
                     "dataset_size": 1628,
                     "class_ratio": null,
@@ -836,8 +836,8 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/translation-efficiency-mouse/translation-efficiency-mouse_test.csv.gz",
-                    "sha256": "3d532839205846a993f43a17371faf7dcb4edc67f0229834602a0a1f9206c130"
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/translation-efficiency-mouse/translation-efficiency-mouse_test.csv.gz",
+                    "sha256": "a13684be375a4a3a3cbb1210c586449201cc31294e7be99ed0e6be64f44ee589"
                 }
             },
             "task_category": "Translation Efficiency Prediction",
@@ -847,7 +847,7 @@
                 "test"
             ],
             "scoring_metric": "Spearman correlation",
-            "core_set": false
+            "core_set": true
         },
         {
             "dataset_name": "rnahl-human",
@@ -906,7 +906,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/rnahl-human/rnahl-human_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/rnahl-human/rnahl-human_train.csv.gz",
                     "sha256": "7b20de46922559f253e816fce002c4a53341ac5f6e90eb93399bbfbffdb39496"
                 },
                 "val": {
@@ -942,7 +942,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/rnahl-human/rnahl-human_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/rnahl-human/rnahl-human_val.csv.gz",
                     "sha256": "cc02228287af0b5f06401a0e289e680f0a16945c8781ad67804c9bfa5dca3e63"
                 },
                 "test": {
@@ -978,7 +978,7 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/rnahl-human/rnahl-human_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/rnahl-human/rnahl-human_test.csv.gz",
                     "sha256": "08cb44392ed201cf88f0d859cec3ba10561fad4a2ae32c42af2053f91c4d3a8e"
                 }
             },
@@ -1020,7 +1020,7 @@
                         "sequence": {
                             "min": 345,
                             "max": 12288,
-                            "median": 2874
+                            "median": 2922
                         }
                     },
                     "seq_alphabet": {
@@ -1032,9 +1032,9 @@
                         ]
                     },
                     "labels": {
-                        "min": -3.48046875,
+                        "min": -3.640625,
                         "max": 4.125,
-                        "median": 0.0414886474609375
+                        "median": 0.040283203125
                     },
                     "dataset_size": 9606,
                     "class_ratio": null,
@@ -1048,15 +1048,15 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/rnahl-mouse/rnahl-mouse_train.csv.gz",
-                    "sha256": "a31bb103c4bc32d3dc0ce43a0317ad13d6ad4d511c1dbeb535fde18778fdbf64"
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/rnahl-mouse/rnahl-mouse_train.csv.gz",
+                    "sha256": "5bf9df0dc9d776f82019e26f87f2fb2b840a8878bbd60acbbd24c11aee966d9a"
                 },
                 "val": {
                     "seq_length": {
                         "sequence": {
-                            "min": 341,
+                            "min": 317,
                             "max": 12288,
-                            "median": 2838
+                            "median": 2769
                         }
                     },
                     "seq_alphabet": {
@@ -1068,9 +1068,9 @@
                         ]
                     },
                     "labels": {
-                        "min": -3.640625,
-                        "max": 3.060546875,
-                        "median": 0.012363433837890625
+                        "min": -3.404296875,
+                        "max": 3.6328125,
+                        "median": 0.047271728515625
                     },
                     "dataset_size": 2058,
                     "class_ratio": null,
@@ -1084,15 +1084,15 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/rnahl-mouse/rnahl-mouse_val.csv.gz",
-                    "sha256": "bfc1fd7b6a9777d2ea75afb9403d501304030a3c9276a3f8ecfa1ca6673f3651"
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/rnahl-mouse/rnahl-mouse_val.csv.gz",
+                    "sha256": "bd18f7db0b2b647fd7ab0f0945d266990329572fcff2ad86af422bebb819e598"
                 },
                 "test": {
                     "seq_length": {
                         "sequence": {
-                            "min": 317,
+                            "min": 341,
                             "max": 12288,
-                            "median": 2868
+                            "median": 2694
                         }
                     },
                     "seq_alphabet": {
@@ -1105,8 +1105,8 @@
                     },
                     "labels": {
                         "min": -2.984375,
-                        "max": 3.5625,
-                        "median": 0.027496337890625
+                        "max": 3.060546875,
+                        "median": 0.0021915435791015625
                     },
                     "dataset_size": 2059,
                     "class_ratio": null,
@@ -1120,8 +1120,8 @@
                         "splice",
                         "target"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/rnahl-mouse/rnahl-mouse_test.csv.gz",
-                    "sha256": "7df87014626b99022d70a44646e11e3d7ba8df9e4ae80b756b96c0edcae490f1"
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/rnahl-mouse/rnahl-mouse_test.csv.gz",
+                    "sha256": "32d2a9a47bdec1d2eb244611addca5efcd18751d8f44b9af505c62fcb978a024"
                 }
             },
             "task_category": "RNA Stability Prediction",
@@ -1191,7 +1191,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-pseudo/mrl-sample-egfp-pseudo_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-pseudo/mrl-sample-egfp-pseudo_train.csv.gz",
                     "sha256": "f5aa2c47979ddb665ab41cf1267673ad4fc325f5d73ab30433e3b53a52c4b671"
                 },
                 "val": {
@@ -1228,7 +1228,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-pseudo/mrl-sample-egfp-pseudo_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-pseudo/mrl-sample-egfp-pseudo_val.csv.gz",
                     "sha256": "ae4ad015eed9fae3591533175eaa08cd6334a86b348fe16b0fa0b4da10cd355d"
                 },
                 "test": {
@@ -1265,7 +1265,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-pseudo/mrl-sample-egfp-pseudo_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-pseudo/mrl-sample-egfp-pseudo_test.csv.gz",
                     "sha256": "8000e33b71aba69e038c1d952e2aa64c4b7a8b3307356b5e65659572c49db5d5"
                 }
             },
@@ -1336,7 +1336,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-m1pseudo/mrl-sample-egfp-m1pseudo_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-m1pseudo/mrl-sample-egfp-m1pseudo_train.csv.gz",
                     "sha256": "5767cd7a75db276e17514c9ec61d52c8c9471e42962bbe8ee7d882554478e3ff"
                 },
                 "val": {
@@ -1373,7 +1373,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-m1pseudo/mrl-sample-egfp-m1pseudo_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-m1pseudo/mrl-sample-egfp-m1pseudo_val.csv.gz",
                     "sha256": "d1e78af6ea91d5a9a04c223ebbce5283dc7237d6d34b1d1502ea7c47759b7cb5"
                 },
                 "test": {
@@ -1410,7 +1410,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-m1pseudo/mrl-sample-egfp-m1pseudo_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-m1pseudo/mrl-sample-egfp-m1pseudo_test.csv.gz",
                     "sha256": "86143a4640c1483cf580a91469a85c11be4c3126cf91b483c396d7d977d43f5f"
                 }
             },
@@ -1481,7 +1481,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-unmod/mrl-sample-egfp-unmod_train.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-unmod/mrl-sample-egfp-unmod_train.csv.gz",
                     "sha256": "177c70ac62d8628facc7918a12d5d3ccdc2e749321cddaa65422d687bb433fc4"
                 },
                 "val": {
@@ -1518,7 +1518,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-unmod/mrl-sample-egfp-unmod_val.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-unmod/mrl-sample-egfp-unmod_val.csv.gz",
                     "sha256": "4e3cd7522dfe8fedbeb8b5e31ce9554ae63c25b6a0e894b456be4072c64565f3"
                 },
                 "test": {
@@ -1555,7 +1555,7 @@
                         "u_oof_start",
                         "kozak_quality"
                     ],
-                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/d2fd198c62746770a52a71617a684b26695b97fc/v1/mrl-sample-egfp-unmod/mrl-sample-egfp-unmod_test.csv.gz",
+                    "dataset_url": "https://huggingface.co/datasets/genomic-benchmarks/mRNABench/resolve/c31a71ac52c4766ff102db0ce433f586a6755195/v1/mrl-sample-egfp-unmod/mrl-sample-egfp-unmod_test.csv.gz",
                     "sha256": "5aa43de5dcd1f44ea6a5f3009ecbea361cf30e07d34c0d2ca05d7606c64b3ad2"
                 }
             },

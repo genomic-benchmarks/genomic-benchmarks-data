@@ -196,7 +196,7 @@
                 "test"
             ],
             "scoring_metric": "Spearman correlation",
-            "core_set": false
+            "core_set": true
         },
         {
             "dataset_name": "CRISPROnTarget",
