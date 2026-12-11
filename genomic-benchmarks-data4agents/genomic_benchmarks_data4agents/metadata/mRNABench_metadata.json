@@ -734,7 +734,7 @@
                 "test"
             ],
             "scoring_metric": "Spearman correlation",
-            "core_set": true
+            "core_set": false
         },
         {
             "dataset_name": "rnahl-mouse",
@@ -839,7 +839,7 @@
                 "test"
             ],
             "scoring_metric": "Spearman correlation",
-            "core_set": false
+            "core_set": true
         },
         {
             "dataset_name": "mrl-sample-egfp-pseudo",
