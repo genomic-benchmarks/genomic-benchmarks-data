@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "genomic-benchmarks-data4agents"
-version = "0.0.1"
+version = "1.0.0"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
@@ -20,6 +20,11 @@ dependencies = [
     "requests",
     "tqdm",
 ]
+
+[project.urls]
+Homepage = "https://github.com/genomic-benchmarks/genomic-benchmarks-data"
+Repository = "https://github.com/genomic-benchmarks/genomic-benchmarks-data"
+Issues = "https://github.com/genomic-benchmarks/genomic-benchmarks-data/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["genomic_benchmarks_data4agents"]
